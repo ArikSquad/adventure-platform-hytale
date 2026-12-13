@@ -1,5 +1,3 @@
-
-
 # adventure-platform-hytale
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue)](license.txt)
